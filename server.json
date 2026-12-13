@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kanishkabuilds17/rea",
+  "title": "REA — Deftly Solutions Edition",
+  "description": "Reverse engineer anything from your terminal or agent with one CLI and MCP server — maintained by Kanishka Rana at Deftly Solutions.",
+  "websiteUrl": "https://www.deftlysolutions.in",
+  "repository": {
+    "url": "https://github.com/kanishkabuilds17/rea",
+    "source": "github"
+  },
+  "version": "7.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "rea-agents",
+      "version": "7.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
